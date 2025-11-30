@@ -16,29 +16,22 @@ public class LambdaCalculus {
 
             // i. Filter out all even numbers (Keep only odds)
             // Logic: n % 2 != 0 means it is odd.
-            List<Integer> oddNumbers = numbers.stream()
-                    .filter(n -> n % 2 != 0)
-                    .collect(Collectors.toList());
+            List<Integer> oddNumbers = numbers.stream().filter(n -> n % 2 != 0).collect(Collectors.toList());
             System.out.println("i. Filtered (Odds only): " + oddNumbers);
 
             // ii. Map to Squares
             // Logic: n -> n * n
-            List<Integer> squares = numbers.stream()
-                    .map(n -> n * n)
-                    .collect(Collectors.toList());
+            List<Integer> squares = numbers.stream().map(n -> n * n).collect(Collectors.toList());
             System.out.println("ii. Squares: " + squares);
 
             // iii. Reduce to Sum
             // Logic: Start at 0, add 'a' (running total) + 'b' (current number)
-            int sum = numbers.stream()
-                    .reduce(0, (a, b) -> a + b);
+            int sum = numbers.stream().reduce(0, (a, b) -> a + b);
             System.out.println("iii. Sum of all numbers: " + sum);
 
             // iv. Sort in Descending Order
             // Logic: (a, b) -> b - a sorts high to low.
-            List<Integer> sortedDesc = numbers.stream()
-                    .sorted((a, b) -> b - a)
-                    .collect(Collectors.toList());
+            List<Integer> sortedDesc = numbers.stream().sorted((a, b) -> b - a).collect(Collectors.toList());
             System.out.println("iv. Sorted Descending: " + sortedDesc);
 
             // v. Print Each Element
