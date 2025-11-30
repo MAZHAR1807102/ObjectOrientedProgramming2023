@@ -1,0 +1,6 @@
+TV,400
+Headphones,50
+Laptop,1200
+Mouse,25
+Keyboard,45
+Monitor,300

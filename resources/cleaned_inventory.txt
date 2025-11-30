@@ -1,0 +1,5 @@
+Keyboard
+Laptop
+Monitor
+Mouse
+Webcam
